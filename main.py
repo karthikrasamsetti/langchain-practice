@@ -169,7 +169,7 @@ from langchain_tavily import TavilySearch
 
 
 from schemas import AgentResponse
-from prompt import REACT_PROMPT_WITH_FORMAT_INSTRUCTIONS
+# from prompt import REACT_PROMPT_WITH_FORMAT_INSTRUCTIONS     # not required in latest versions
 
 tools = [TavilySearch()]
 llm = ChatOpenAI(model="gpt-4o-mini")
@@ -177,7 +177,7 @@ llm = ChatOpenAI(model="gpt-4o-mini")
 agent = create_agent(
     model=llm,
     tools=tools,
-    system_prompt=REACT_PROMPT_WITH_FORMAT_INSTRUCTIONS,
+    # system_prompt=REACT_PROMPT_WITH_FORMAT_INSTRUCTIONS, # not required in latest versions
     response_format=AgentResponse,
 )
 
